@@ -55,22 +55,7 @@ hardening before collecting real resident information.
 Hosting references: https://render.com/docs/deploy-node-express-app and
 https://render.com/docs/disks.
 
-## Demonstrate the instructor requirements
 
-- **WebGL:** Open the dashboard and check **WebGL map renderer active**. The
-  status areas are drawn with GLSL vertex/fragment shaders, a GPU vertex buffer,
-  and `gl.drawArrays` in `src/components/WebGLZoneLayer.tsx`. SVG supplies labels,
-  outlines, and accessible selection. If WebGL is unavailable, the map explicitly
-  reports an SVG fallback; use a browser with WebGL enabled for assessment.
-- **Multiple connected users:** Open the deployed address on two devices or in
-  separate browser profiles. The header should show two connected browsers.
-  Sign into separate demo resident accounts, post a report in one, and observe
-  it appear on the other without reloading. Announcements and deletions also
-  synchronize. `/api/events` maintains separate SSE connections and notifies
-  every client when shared data changes. The count is open connections/tabs,
-  not unique people. SSE reconnects automatically after interruptions.
-
-This is a collaborative multiuser application, not a multiplayer game.
 
 ## Check a production build locally
 
