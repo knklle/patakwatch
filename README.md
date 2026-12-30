@@ -1,5 +1,12 @@
 # PatakWatch
 
+Group Members:
+Galucan, Kate Nikolle
+Lumindas, Darsan Genn
+Villarin, Yisha
+
+
+
 Community water status reporting for Barangay Tibanga, Iligan City. React and
 TypeScript frontend, Express backend, WebGL map rendering, and server-sent
 events (SSE) for live updates across multiple connected browsers.
