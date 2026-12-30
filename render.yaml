@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: patakwatch
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22.16.0
+      # Classroom demo: sample accounts and reset remain available.
+      - key: DEMO_MODE
+        value: "true"

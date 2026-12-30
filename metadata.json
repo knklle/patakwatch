@@ -1,0 +1,6 @@
+{
+  "name": "PatakWatch",
+  "description": "Iligan City exclusive community water-status reporting and restoration tracking system, starting with Barangay Tibanga and comparing resident reports with ICWS advisories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

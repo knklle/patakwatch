@@ -1,0 +1,551 @@
+{
+  "barangay": "Barangay San Isidro",
+  "zones": [
+    {
+      "id": "purok-1",
+      "purokCode": "Purok 1",
+      "name": "Mabini North",
+      "landmark": "Elevated Water Tank & North Chapel",
+      "elevationNote": "Upper feeder line"
+    },
+    {
+      "id": "purok-2",
+      "purokCode": "Purok 2",
+      "name": "Rizal Plaza",
+      "landmark": "Barangay Hall & Elementary School",
+      "elevationNote": "Central trunk line"
+    },
+    {
+      "id": "purok-3",
+      "purokCode": "Purok 3",
+      "name": "Bonifacio East",
+      "landmark": "Riverside Footbridge & East Alley",
+      "elevationNote": "Mixed elevation branch"
+    },
+    {
+      "id": "purok-4",
+      "purokCode": "Purok 4",
+      "name": "Del Pilar Market",
+      "landmark": "Public Market & Tricycle Terminal",
+      "elevationNote": "High-demand commercial branch"
+    },
+    {
+      "id": "purok-5",
+      "purokCode": "Purok 5",
+      "name": "Luna Creek",
+      "landmark": "South Creek Crossing",
+      "elevationNote": "Tail-end distribution line"
+    },
+    {
+      "id": "purok-6",
+      "purokCode": "Purok 6",
+      "name": "Silang South",
+      "landmark": "Perimeter Road & Basketball Court",
+      "elevationNote": "Outer southern spur"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-admin-1",
+      "name": "Engr. Mateo Villanueva",
+      "email": "admin@patakwatch.local",
+      "role": "admin",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-2",
+      "isSample": true,
+      "createdAt": "2026-11-15T08:57:53.074Z",
+      "passwordHash": "712162525bed78222b7c428c8fb099c78496097c76ac3d7fdcd33e13938d9c27"
+    },
+    {
+      "id": "usr-res-1",
+      "name": "Elena Cruz",
+      "email": "elena@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-3",
+      "isSample": true,
+      "createdAt": "2026-11-15T09:17:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-2",
+      "name": "Marco Bautista",
+      "email": "marco@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-3",
+      "isSample": true,
+      "createdAt": "2026-11-15T09:27:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-3",
+      "name": "Teresa Mendoza",
+      "email": "teresa@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-3",
+      "isSample": true,
+      "createdAt": "2026-11-15T09:37:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-4",
+      "name": "Ramon Aquino",
+      "email": "ramon@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-3",
+      "isSample": true,
+      "createdAt": "2026-11-15T09:47:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-5",
+      "name": "Lorna Navarro",
+      "email": "lorna@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-3",
+      "isSample": true,
+      "createdAt": "2026-11-15T09:57:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-6",
+      "name": "Danilo Reyes",
+      "email": "danilo@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-3",
+      "isSample": true,
+      "createdAt": "2026-11-15T10:07:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-7",
+      "name": "Grace Tolentino",
+      "email": "grace@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-3",
+      "isSample": true,
+      "createdAt": "2026-11-15T10:17:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-8",
+      "name": "Noel Pangilinan",
+      "email": "noel@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-3",
+      "isSample": true,
+      "createdAt": "2026-11-15T10:27:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-9",
+      "name": "Carla Santos",
+      "email": "carla@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-2",
+      "isSample": true,
+      "createdAt": "2026-11-15T10:37:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-10",
+      "name": "Paolo Mercado",
+      "email": "paolo@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-2",
+      "isSample": true,
+      "createdAt": "2026-11-15T10:42:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-11",
+      "name": "Bea Dizon",
+      "email": "bea@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-1",
+      "isSample": true,
+      "createdAt": "2026-11-15T10:47:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-12",
+      "name": "Arnel Castillo",
+      "email": "arnel@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-1",
+      "isSample": true,
+      "createdAt": "2026-11-15T10:52:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-13",
+      "name": "Jose Lim",
+      "email": "jose@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-4",
+      "isSample": true,
+      "createdAt": "2026-11-15T10:57:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-14",
+      "name": "Maricel Ocampo",
+      "email": "maricel@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-4",
+      "isSample": true,
+      "createdAt": "2026-11-15T11:02:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-15",
+      "name": "Kevin Soriano",
+      "email": "kevin@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-4",
+      "isSample": true,
+      "createdAt": "2026-11-15T11:07:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-16",
+      "name": "Myrna Velasco",
+      "email": "myrna@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-5",
+      "isSample": true,
+      "createdAt": "2026-11-15T11:12:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-17",
+      "name": "Rico Fernandez",
+      "email": "rico@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-6",
+      "isSample": true,
+      "createdAt": "2026-11-15T11:17:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-18",
+      "name": "Hannah Sarmiento",
+      "email": "hannah@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-3",
+      "isSample": true,
+      "createdAt": "2026-11-15T11:22:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-19",
+      "name": "Victor Alcantara",
+      "email": "victor@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-3",
+      "isSample": true,
+      "createdAt": "2026-11-15T11:27:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    },
+    {
+      "id": "usr-res-20",
+      "name": "Jessa Magno",
+      "email": "jessa@resident.local",
+      "role": "resident",
+      "barangay": "Barangay San Isidro",
+      "zoneId": "purok-1",
+      "isSample": true,
+      "createdAt": "2026-11-15T11:32:53.074Z",
+      "passwordHash": "8929d8d6097248b5622c13ad0a3bfbf23c72aa8d4331ff6807f6d3af6d1d19c2"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-1",
+      "userId": "usr-res-17",
+      "reporterLabel": "Rico F. (Sample)",
+      "zoneId": "purok-6",
+      "status": "normal_supply",
+      "comment": "Flushing finished and pressure looks normal along Perimeter Road.",
+      "createdAt": "2026-11-15T14:42:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-2",
+      "userId": "usr-res-2",
+      "reporterLabel": "Marco B. (Sample)",
+      "zoneId": "purok-3",
+      "status": "no_water",
+      "comment": "Still completely dry in East Alley past the expected restoration window.",
+      "createdAt": "2026-11-15T17:35:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-3",
+      "userId": "usr-res-11",
+      "reporterLabel": "Bea D. (Sample)",
+      "zoneId": "purok-1",
+      "status": "weak_pressure",
+      "comment": "Slow trickle starting near North Chapel.",
+      "createdAt": "2026-11-15T18:05:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-4",
+      "userId": "usr-res-1",
+      "reporterLabel": "Elena C. (Sample)",
+      "zoneId": "purok-3",
+      "status": "no_water",
+      "comment": "Tap still dry near Riverside Footbridge.",
+      "createdAt": "2026-11-15T18:15:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-5",
+      "userId": "usr-res-2",
+      "reporterLabel": "Marco B. (Sample)",
+      "zoneId": "purok-3",
+      "status": "weak_pressure",
+      "comment": "Update: hearing air in pipes and getting a thin trickle now.",
+      "createdAt": "2026-11-15T18:29:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-6",
+      "userId": "usr-res-3",
+      "reporterLabel": "Teresa M. (Sample)",
+      "zoneId": "purok-3",
+      "status": "no_water",
+      "comment": "No water yet on elevated side of Bonifacio East.",
+      "createdAt": "2026-11-15T18:21:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-7",
+      "userId": "usr-res-4",
+      "reporterLabel": "Ramon A. (Sample)",
+      "zoneId": "purok-3",
+      "status": "no_water",
+      "comment": "Still dry as of check.",
+      "createdAt": "2026-11-15T18:26:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-8",
+      "userId": "usr-res-5",
+      "reporterLabel": "Lorna N. (Sample)",
+      "zoneId": "purok-3",
+      "status": "no_water",
+      "comment": "Only air when opening the faucet.",
+      "createdAt": "2026-11-15T18:33:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-9",
+      "userId": "usr-res-6",
+      "reporterLabel": "Danilo R. (Sample)",
+      "zoneId": "purok-3",
+      "status": "no_water",
+      "comment": "No supply at all in Block 4.",
+      "createdAt": "2026-11-15T18:43:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-10",
+      "userId": "usr-res-7",
+      "reporterLabel": "Grace T. (Sample)",
+      "zoneId": "purok-3",
+      "status": "weak_pressure",
+      "comment": "Weak flow, taking ~5 mins to fill a pail.",
+      "createdAt": "2026-11-15T18:38:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-11",
+      "userId": "usr-res-8",
+      "reporterLabel": "Noel P. (Sample)",
+      "zoneId": "purok-3",
+      "status": "weak_pressure",
+      "comment": "Water came back slowly with low pressure.",
+      "createdAt": "2026-11-15T18:48:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-12",
+      "userId": "usr-res-18",
+      "reporterLabel": "Hannah S. (Sample)",
+      "zoneId": "purok-3",
+      "status": "normal_supply",
+      "comment": "Water returned at normal pressure near the lower main.",
+      "createdAt": "2026-11-15T18:41:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-13",
+      "userId": "usr-res-19",
+      "reporterLabel": "Victor A. (Sample)",
+      "zoneId": "purok-3",
+      "status": "normal_supply",
+      "comment": "Steady normal water supply returned around 10 mins ago.",
+      "createdAt": "2026-11-15T18:51:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-14",
+      "userId": "usr-res-11",
+      "reporterLabel": "Bea D. (Sample)",
+      "zoneId": "purok-1",
+      "status": "normal_supply",
+      "comment": "Pressure stabilized back to normal near North Chapel.",
+      "createdAt": "2026-11-15T18:23:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-15",
+      "userId": "usr-res-12",
+      "reporterLabel": "Arnel C. (Sample)",
+      "zoneId": "purok-1",
+      "status": "normal_supply",
+      "comment": "Clear, steady water flow.",
+      "createdAt": "2026-11-15T18:36:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-16",
+      "userId": "usr-res-20",
+      "reporterLabel": "Jessa M. (Sample)",
+      "zoneId": "purok-1",
+      "status": "weak_pressure",
+      "comment": "Water is back, though upper floor still weak.",
+      "createdAt": "2026-11-15T18:45:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-17",
+      "userId": "usr-res-9",
+      "reporterLabel": "Carla S. (Sample)",
+      "zoneId": "purok-2",
+      "status": "normal_supply",
+      "comment": "Normal supply restored near Barangay Hall.",
+      "createdAt": "2026-11-15T18:32:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-18",
+      "userId": "usr-res-10",
+      "reporterLabel": "Paolo M. (Sample)",
+      "zoneId": "purok-2",
+      "status": "weak_pressure",
+      "comment": "Usable flow, pressure still building up.",
+      "createdAt": "2026-11-15T18:46:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-19",
+      "userId": "usr-res-13",
+      "reporterLabel": "Jose L. (Sample)",
+      "zoneId": "purok-4",
+      "status": "no_water",
+      "comment": "Market stalls still without water.",
+      "createdAt": "2026-11-15T18:19:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-20",
+      "userId": "usr-res-14",
+      "reporterLabel": "Maricel O. (Sample)",
+      "zoneId": "purok-4",
+      "status": "no_water",
+      "comment": "Nothing coming out near tricycle terminal.",
+      "createdAt": "2026-11-15T18:35:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-21",
+      "userId": "usr-res-15",
+      "reporterLabel": "Kevin S. (Sample)",
+      "zoneId": "purok-4",
+      "status": "weak_pressure",
+      "comment": "Slight trickle just started on ground floor tap.",
+      "createdAt": "2026-11-15T18:50:53.074Z",
+      "isSample": true
+    },
+    {
+      "id": "rep-22",
+      "userId": "usr-res-16",
+      "reporterLabel": "Myrna V. (Sample)",
+      "zoneId": "purok-5",
+      "status": "no_water",
+      "comment": "Tail-end line is still completely dry.",
+      "createdAt": "2026-11-15T18:39:53.074Z",
+      "isSample": true
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "Emergency Gate Valve Replacement — San Isidro Mainline",
+      "sourceName": "San Isidro Water District Advisory #2026-41",
+      "sourceUrl": "https://waterdistrict.example.org/advisories/2026-41",
+      "affectedZoneIds": [
+        "purok-1",
+        "purok-2",
+        "purok-3",
+        "purok-4",
+        "purok-5"
+      ],
+      "scheduledInterruptionAt": "2026-11-15T14:57:53.074Z",
+      "initialExpectedRestorationAt": "2026-11-15T17:27:53.074Z",
+      "expectedRestorationAt": "2026-11-15T18:12:53.074Z",
+      "description": "Unplanned isolation of the 200mm primary distribution valve near Mabini North Tank to repair a leaking flange. Gradual line repressurization will follow completion.",
+      "createdBy": "Engr. Mateo Villanueva",
+      "createdAt": "2026-11-15T14:47:53.074Z",
+      "isSample": true,
+      "revisions": [
+        {
+          "id": "rev-1",
+          "expectedRestorationAt": "2026-11-15T18:12:53.074Z",
+          "note": "Valve seating took longer than planned; utility crew started flushing and slow repressurization from Purok 1 downward.",
+          "updatedBy": "Engr. Mateo Villanueva",
+          "updatedAt": "2026-11-15T18:02:53.074Z"
+        }
+      ]
+    },
+    {
+      "id": "ann-2",
+      "title": "Scheduled Hydrant Flushing Notice (Silang South Spur)",
+      "sourceName": "Barangay Water Committee Bulletin #18",
+      "sourceUrl": "https://sanisidro.example.gov.ph/water-bulletin-18",
+      "affectedZoneIds": [
+        "purok-6"
+      ],
+      "scheduledInterruptionAt": "2026-11-15T12:57:53.074Z",
+      "initialExpectedRestorationAt": "2026-11-15T14:27:53.074Z",
+      "expectedRestorationAt": "2026-11-15T14:27:53.074Z",
+      "description": "Routine morning sediment flushing along the Purok 6 southern spur. Normal flow expected to stabilize shortly after flushing.",
+      "createdBy": "Engr. Mateo Villanueva",
+      "createdAt": "2026-11-15T11:57:53.074Z",
+      "isSample": true,
+      "revisions": []
+    }
+  ],
+  "sessions": []
+}
