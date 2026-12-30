@@ -1,8 +1,8 @@
 # PatakWatch
 
 Group Members:
-Galucan, Kate Nikolle
-Lumindas, Darsan Genn
+Galucan, Kate Nikolle |
+Lumindas, Darsan Genn |
 Villarin, Yisha
 
 
