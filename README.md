@@ -5,13 +5,12 @@ Galucan, Kate Nikolle |
 Lumindas, Darsan Genn |
 Villarin, Yisha
 
-## Video Link
-***https://drive.google.com/file/d/1fIjhL3WdCzOsh36SiAt1x01Z8DIeb6xq/view?usp=sharing***
-
-
 Community water status reporting for Barangay Tibanga, Iligan City. React and
 TypeScript frontend, Express backend, WebGL map rendering, and server-sent
 events (SSE) for live updates across multiple connected browsers.
+
+## Video Link
+***https://drive.google.com/file/d/1fIjhL3WdCzOsh36SiAt1x01Z8DIeb6xq/view?usp=sharing***
 
 ## Run locally
 
